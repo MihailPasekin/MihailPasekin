@@ -22,7 +22,7 @@ What I have delivered for companies:
 | Backend | C#, .NET, PHP, Laravel, SQL, SAP Business One |
 | Frontend | Blazor, React, Next.js, TypeScript |
 | Mobile | Flutter, Dart |
-| Infrastructure and automation | Docker, CI/CD, Python |
+| Infrastructure and automation | Docker, CI/CD, Python, Hermes, Kubernetis|
 
 ## Commercial work
 
