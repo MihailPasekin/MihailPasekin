@@ -31,4 +31,4 @@ What I have delivered for companies:
 
 ## Languages
 
-Russian (native), English (B2), Spanish (B1)
+Russian (native), English (A2), Spanish (B1)
